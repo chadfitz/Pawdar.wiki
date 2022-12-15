@@ -11,11 +11,11 @@
 - Users can search for pets with specific categories/tags
 - Users can search by location
 
-### 4. Favorites (1/5/23, 2 days)
-- Logged in users can 'favorite' certain animals
-
-### 5. Profile and Favorites pages (1/9/23, 1 day)
+### 4. Profile page (1/5/23, 1 day)
 - Users have a profile page displaying their information
+
+### 5. Favorites  (1/6/23, 2 days)
+- Logged in users can 'favorite' certain animals
 - Logged in users have a favorites page with their favorite animals
 
 ### 6. Schedule a meet & greet (1/10/23, 2 days)
