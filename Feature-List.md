@@ -1,5 +1,3 @@
-# Feature List
-
 ### 1. Hosting
 
 ### 2. User Auth(12/23/22, 2 days)
