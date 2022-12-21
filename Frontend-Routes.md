@@ -1,0 +1,16 @@
+- `/`  
+  - `Splash`  
+- `/login`  
+  - `SessionForm`  
+- `Home`  
+  - `AnimalIndex`  
+    - `AnimalIndexItem`  
+- `/users/:userId`  
+  - `ProfileComponent`  
+  - `FavoritesIndex`  
+    - `FavoritesIndexItem`  
+  - `MeetingsIndex`  
+    - `MeetingsIndexItem`  
+- `OrganizationIndex`  
+  - `OrganizationIndexItem`  
+  
