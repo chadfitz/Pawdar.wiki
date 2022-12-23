@@ -7,5 +7,5 @@
 - [Feature List](Feature-List)
 - [Schema](Schema)
 - Sample State
-- Frontend Routes
+- [Frontend Routes](Frontend-Routes)
 - [Backend Routes](Backend-Routes)
