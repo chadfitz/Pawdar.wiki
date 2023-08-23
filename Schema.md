@@ -65,3 +65,21 @@
 - index on `[:animal_id, :organization_id], unique: true
 - `belongs_to user`
 - `belongs_to animal`
+
+## `meet and greets`
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| id              | bigint        | not null, primary key          |
+| start_time      | string        | not null                       |
+| date            | string        | not null                       |
+| user_id         | bigint        | not null, indexed, foreign key |
+| animal_id       | bigint        | not null, indexed, foreign key |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+
+- `user_id` references `users`
+- `animal_id` references `animals`
+- index on `[:animal_id, :organization_id], unique: true
+- `belongs_to user`
+- `belongs_to animal`
